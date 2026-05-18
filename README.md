@@ -6,10 +6,9 @@ A highly structured, reusable JavaScript-only monorepo template built using **np
 
 ```text
 js-monorepo-template/
-├── packages/
-│   ├── db/          # Prisma 7 schema + PostgreSQL Driver Adapter (pg)
-│   ├── backend/     # Express API server + Database initialization check
-│   └── frontend/    # Vite + React client application
+├── db/              # Prisma 7 schema + PostgreSQL Driver Adapter (pg)
+├── backend/         # Express API server + Database initialization check
+├── frontend/        # Vite + React client application
 ├── .env             # Global environment variables (Single source of truth)
 └── package.json     # Workspace management and orchestrator scripts
 ```
