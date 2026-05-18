@@ -31,6 +31,10 @@ const corsOptions = {
 app.use(cors(corsOptions));
 app.use(express.json());
 
+app.get('/api/test', (req, res) => {
+  res.json({ message: "🚀 Hello from the monorepo backend API!" });
+});
+
 async function testDbConnection() {
   try {
     // Tries to read 1 record from your placeholder template model
