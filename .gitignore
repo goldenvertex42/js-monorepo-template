@@ -141,3 +141,17 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# Build outputs
+dist/
+packages/frontend/dist/
+
+# IDE and OS files
+.DS_Store
+.vscode/
+
+# Prisma generated artifacts
+**/db/src/generated/
+**/src/generated/
+/node_modules/
+.env
